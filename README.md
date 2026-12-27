@@ -197,7 +197,7 @@ Place `dataset_list.csv` in the project directory, alongside the notebook.
 jupyter lab
 ```
 
-Open `ABC_Tech(2).ipynb` and run the notebook cells in order.
+Open `ABC_Tech.ipynb` and run the notebook cells in order.
 
 ## Future Improvements
 
