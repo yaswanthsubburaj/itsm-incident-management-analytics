@@ -148,12 +148,10 @@ A suggested repository layout is:
 ```text
 itsm-incident-management-analytics/
 ├── ABC_Tech(2).ipynb
-├── dataset_list.csv          # local data file; not included in the repository
+├── dataset_list.csv          
 ├── requirements.txt
 └── README.md
 ```
-
-If you rename the notebook before publishing, update the filename in this section accordingly.
 
 ## Getting Started
 
@@ -191,7 +189,7 @@ python -m pip install -r requirements.txt
 
 ### 4. Add the dataset
 
-Place `dataset_list.csv` in the project directory, alongside the notebook. Make sure you have permission to access and use the dataset.
+Place `dataset_list.csv` in the project directory, alongside the notebook.
 
 ### 5. Run the notebook
 
@@ -216,4 +214,4 @@ This repository documents an analytical and machine learning project. The models
 
 ## Author
 
-**Yaswanth S.**
+**Yaswanth S**
